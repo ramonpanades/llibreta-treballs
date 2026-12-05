@@ -17,5 +17,5 @@
 //      «service_role». L'aplicació es negarà a funcionar si ho fas.
 // =====================================================================
 
-export const SUPABASE_URL = 'https://EL-TEU-PROJECTE.supabase.co';
-export const SUPABASE_KEY = 'ENGANXA-AQUI-LA-CLAU-PUBLICA';
+export const SUPABASE_URL = 'https://qealuxrkumdlbziwxgsr.supabase.co';
+export const SUPABASE_KEY = 'sb_publishable_jtLuH_MdBQrgoRhqEzdQbQ_wDk82ust';
